@@ -1,0 +1,233 @@
+[
+  // 1. たまや (例)
+  {
+    "shopId": "SHOP_TAMAYA",
+    "shopName": "たまや",
+    "items": [
+      {"index": 1, "name": "ヒールボール"},
+      {"index": 2, "name": "ネットボール"},
+      {"index": 3, "name": "ネストボール"},
+      {"index": 4, "name": "ダイブボール"},
+　　　 {"index": 5, "name": "ダークボール"},
+      {"index": 6, "name": "タイマーボール"},
+      {"index": 7, "name": "クイックボール"},
+      {"index": 8, "name": "リピートボール"},
+　　　 {"index": 9, "name": "ゴージャスボール"},
+      {"index": 10, "name": "プレミアボール"}	
+      // ... その他のアイテム
+    ]
+  },
+
+  // 2. いしや (例)
+  {
+    "shopId": "SHOP_ISHIYA",
+    "shopName": "いしや",
+    "items": [
+      {"index": 1, "name": "ほのおのいし"},
+      {"index": 2, "name": "かみなりのいし"},
+      {"index": 3, "name": "みずのいし"},
+      {"index": 4, "name": "リーフのいし"},
+　　　 {"index": 5, "name": "たいようのいし"},
+      {"index": 6, "name": "つきのいし"},
+      {"index": 7, "name": "ひかりのいし"},
+      {"index": 8, "name": "やみのいし"},
+　　　 {"index": 9, "name": "めざめいし"},
+      {"index": 10, "name": "こおりのいし"},
+      {"index": 11, "name": "アゴのカセキ"},
+      {"index": 12, "name": "ヒレのカセキ"},
+      {"index": 13, "name": "ひみつのコハク"}
+      // ... その他のアイテム
+    ]
+  }
+
+  
+  // 3. ミント屋1 (例)
+  {
+    "shopId": "SHOP_MINT_1",
+    "shopName": "ミント屋1",
+    "items": [
+      {"index": 1, "name": "さみしがりミント"},
+      {"index": 2, "name": "いじっぱりミント"},
+      {"index": 3, "name": "やんちゃミント"},
+      {"index": 4, "name": "ゆうかんミント"},
+      {"index": 5, "name": "まじめミント"}
+      // ... その他のアイテム
+    ]
+  },
+
+  // 4. ミント屋2 (例)
+  {
+    "shopId": "SHOP_MINT_2",
+    "shopName": "ミント屋2",
+    "items": [
+      {"index": 1, "name": "ずぶといミント"},
+      {"index": 2, "name": "わんぱくミント"},
+      {"index": 3, "name": "のうてんきミント"},
+      {"index": 4, "name": "のんきミント"},
+      {"index": 5, "name": "まじめミント"}
+      // ... その他のアイテム
+    ]
+  },
+
+　// 5. ミント屋3 (例)
+  {
+    "shopId": "SHOP_MINT_3",
+    "shopName": "ミント屋3",
+    "items": [
+      {"index": 1, "name": "ひかえめミント"},
+      {"index": 2, "name": "おっとりミント"},
+      {"index": 3, "name": "うっかりやミント"},
+      {"index": 4, "name": "れいせいミント"},
+      {"index": 5, "name": "まじめミント"}
+      // ... その他のアイテム
+    ]
+  },
+
+ 　// 6. ミント屋4 (例)
+  {
+    "shopId": "SHOP_MINT_4",
+    "shopName": "ミント屋4",
+    "items": [
+      {"index": 1, "name": "おだやかミント"},
+      {"index": 2, "name": "おとなしいミント"},
+      {"index": 3, "name": "しんちょうミント"},
+      {"index": 4, "name": "なまいきミント"},
+      {"index": 5, "name": "まじめミント"}
+      // ... その他のアイテム
+    ]
+  },
+
+
+
+ // 7. きのみ屋1 (例)
+  {
+    "shopId": "SHOP_FRUIT_1",
+    "shopName": "きのみ屋1",
+    "items": [
+      {"index": 1, "name": "オッカのみ"},
+      {"index": 2, "name": "イトケのみ"},
+      {"index": 3, "name": "ソクノのみ"},
+      {"index": 4, "name": "リンドのみ"},
+      {"index": 5, "name": "ヤチェのみ"},
+      {"index": 6, "name": "ヨブのみ"}
+      // ... その他のアイテム
+    ]
+  },
+
+　// 8. きのみ屋2 (例)
+  {
+    "shopId": "SHOP_FRUIT_2",
+    "shopName": "きのみ屋2",
+    "items": [
+      {"index": 1, "name": "ビアーのみ"},
+      {"index": 2, "name": "シュカのみ"},
+      {"index": 3, "name": "バコウのみ"},
+      {"index": 4, "name": "ウタンのみ"},
+      {"index": 5, "name": "タンガのみ"},
+      {"index": 6, "name": "ヨロギのみ"}
+      // ... その他のアイテム
+    ]
+  },
+
+　// 9. きのみ屋3 (例)
+  {
+    "shopId": "SHOP_FRUIT_3",
+    "shopName": "きのみ屋3",
+    "items": [
+      {"index": 1, "name": "カシブのみ"},
+      {"index": 2, "name": "ハバンのみ"},
+      {"index": 3, "name": "ナモのみ"},
+      {"index": 4, "name": "リリバのみ"},
+      {"index": 5, "name": "ホズのみ"},
+      {"index": 6, "name": "ロゼルのみ"}
+      // ... その他のアイテム
+    ]
+  },
+
+ // 10. きのみ屋4 (例)
+  {
+    "shopId": "SHOP_FRUIT_4",
+    "shopName": "きのみ屋4",
+    "items": [
+      {"index": 1, "name": "オレンのみ"},
+      {"index": 2, "name": "クラボのみ"},
+      {"index": 3, "name": "カゴのみ"},
+      {"index": 4, "name": "モモンのみ"},
+      {"index": 5, "name": "チーゴのみ"},
+      {"index": 6, "name": "ナナシのみ"},
+      {"index": 7, "name": "キーのみ"}
+      // ... その他のアイテム
+    ]
+  },
+
+ // 11. きのみ屋5 (例)
+  {
+    "shopId": "SHOP_FRUIT_5",
+    "shopName": "きのみ屋5",
+    "items": [
+      {"index": 1, "name": "ザロクのみ"},
+      {"index": 2, "name": "ネコブのみ"},
+      {"index": 3, "name": "タポルのみ"},
+      {"index": 4, "name": "ロメのみ"},
+      {"index": 5, "name": "ウブのみ"},
+      {"index": 6, "name": "マトマのみ"},
+      // ... その他のアイテム
+    ]
+  },
+
+
+ // 12. 戦闘用アイテム屋1 (例)
+  {
+    "shopId": "SHOP_BATTLE_1",
+    "shopName": "戦闘用アイテム屋1",
+    "items": [
+      {"index": 1, "name": "ぎんのこな"},
+      {"index": 2, "name": "メタルコート"},
+      {"index": 3, "name": "やわらかいすな"},
+      {"index": 4, "name": "かたいいし"},
+      {"index": 5, "name": "きせきのタネ"},
+      {"index": 6, "name": "くろいメガネ"},
+      {"index": 7, "name": "くろおび"},
+      {"index": 8, "name": "じしゃく"},
+      {"index": 9, "name": "しんぴのしずく"},
+      {"index": 10, "name": "するどいくちばし"},
+      {"index": 11, "name": "どくばり"},
+      {"index": 12, "name": "とけないこおり"},
+      {"index": 13, "name": "のろいのおふだ"},
+      {"index": 14, "name": "まがったスプーン"},
+　　　 {"index": 15, "name": "もくたん"},
+      {"index": 16, "name": "りゅうのキバ"},
+      {"index": 17, "name": "シルクのスカーフ"},
+      {"index": 18, "name": "ようせいのハネ"},
+      // ... その他のアイテム
+    ]
+  },
+
+ // 13. 戦闘用アイテム屋2 (例)
+  {
+    "shopId": "SHOP_BATTLE_2",
+    "shopName": "戦闘用アイテム屋2",
+    "items": [
+      {"index": 1, "name": "しろいこな"},
+      {"index": 2, "name": "せんせいのツメ"},
+      {"index": 3, "name": "おうじゃのしるし"},
+      {"index": 4, "name": "きあいのハチマキ"},
+      {"index": 5, "name": "ピントレンズ"},
+      {"index": 6, "name": "たべのこし"},
+      {"index": 7, "name": "かいがらのすず"},
+      {"index": 8, "name": "ちからのハチマキ"},
+      {"index": 9, "name": "ものしりメガネ"},
+      {"index": 10, "name": "たつじんのおび"},
+      {"index": 11, "name": "いのちのたま"},
+      {"index": 12, "name": "きあいのタスキ"},
+      {"index": 13, "name": "おおきなねっこ"},
+      {"index": 14, "name": "しんかのきせき"},
+　　　 {"index": 15, "name": "ゴツゴツメット"},
+      {"index": 16, "name": "ノーマルジュエル"},
+      {"index": 17, "name": "じゃくてんほけん"},
+      {"index": 18, "name": "とつげきチョッキ"},
+      // ... その他のアイテム
+    ]
+  },
+  
+]

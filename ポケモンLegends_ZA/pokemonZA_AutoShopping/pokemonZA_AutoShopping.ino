@@ -57,21 +57,21 @@ struct ShopConfig {
 
 // ★★★ ここを設定するだけで動作が変わる ★★★
 //※購入する個数
-const int COMMON_BUY_COUNT = 2; 
+const int COMMON_BUY_COUNT = 900; 
 const ShopConfig SHOP_SETTINGS[SHOP_COUNT + 1] = {
     // Index 0: SHOP_NONE (未使用)
     {false, {{0}, {0}, {0}, {0}, {0}}}, 
 
     // Index 1: SHOP_TAMAYA (たまや - ヒールボールから全10種)
     // たとえば、すべてのボールを買いたい場合 falseにするとお店で購入しない
-    {true,  {{1}, {2}, {3}, {4}, {5}, {6}, {7}, {8}, {9}, {10}}}, 
+    {false,  {{1}, {2}, {3}, {4}, {5}, {6}, {7}, {8}, {9}, {10}}}, 
     
     // Index 2: SHOP_ISHIYA (いしや - ほのおのいしから全13種)
     // たとえば、進化の石全種を買いたい場合
-    {true,  {{1}, {2}, {3}, {4}, {5}, {6}, {7}, {8}, {9}, {10}, {0}, {0}, {0}}}, 
+    {false,  {{1}, {2}, {3}, {4}, {5}, {6}, {7}, {8}, {9}, {10}, {0}, {0}, {0}}}, 
 
     // Index 3: SHOP_MINT_1 (ミント屋1 - さみしがりミントから全5種)
-    {true,  {{2}, {0}, {0}, {0}, {0}}}, // すべて買う設定の例
+    {false,  {{2}, {0}, {0}, {0}, {0}}}, // すべて買う設定の例
     
     // Index 4: SHOP_MINT_2 (ミント屋2 - ずぶといミントから全5種)
     {false,  {{1}, {0}, {0}, {0}, {0}}}, // ひとまず無効設定の例
@@ -98,7 +98,7 @@ const ShopConfig SHOP_SETTINGS[SHOP_COUNT + 1] = {
     {true,  {{1}, {2}, {3}, {4}, {5}, {6}}},
 
     // Index 11: SHOP_BATTLE_1 (戦闘用アイテム屋1 - ぎんのこなから全18種)
-    {true,  {{1}, {3}, {0}, {0}, {0}, {0}, {0}, {0}, {0}, {0}, {0}, {0}, {0}, {0}, {0}, {0}, {0}, {0}}},
+    {false,  {{1}, {3}, {0}, {0}, {0}, {0}, {0}, {0}, {0}, {0}, {0}, {0}, {0}, {0}, {0}, {0}, {0}, {0}}},
 
     // Index 12: SHOP_BATTLE_2 (戦闘用アイテム屋2 - しろいこなから全18種)
     {false,  {{2}, {7}, {11}, {12}, {15}, {17}, {18}, {0}, {0}, {0}, {0}, {0}, {0}, {0}, {0}, {0}, {0}, {0}}},
@@ -613,6 +613,10 @@ void shop_mint_3(){
   resetCamera();
   //0.65秒間上にダッシュ
   dashMove(128, 0, 650);
+  //左に向く
+  turnTo(0, 128, 50);
+  //視点をLでリセットする
+  resetCamera();
   // Aボタンで店に入る/NPCに話しかけてメニューを開く
   // (Aボタンを1回押して、確実に会話メニューに進める)
   pushButton(Button::A, 1000,2); 
@@ -908,7 +912,7 @@ int buyItemAndMove(int shopId, int prevIndex, int targetIndex) {
       delay(longWait);
       
     } 
-    else {
+    else if (is_bulk_shop(shopId)) {
       
       // 【1回目】アイテムを選択
       pushButton(Button::A, semilongwait,1);
@@ -919,9 +923,18 @@ int buyItemAndMove(int shopId, int prevIndex, int targetIndex) {
               pushHat(Hat::UP, hatInterval, COMMON_BUY_COUNT - 1); 
               delay(shortWait);
           }
-      // 【2回目】個数決定,【3回目】購入確定
-      pushButton(Button::A, semilongwait,2);
+      // 【2回目】個数決定,
+      pushButton(Button::A, semilongwait,1);
+      delay(shortWait);
+      //【3回目】購入確定
+      pushButton(Button::A, semilongwait,1);
+      delay(shortWait);
       }
+    }
+    else {
+
+      // 【1回目】アイテムを選択,【2回目】個数決定,【3回目】購入確定
+      pushButton(Button::A, semilongwait,3);
     }
 
     
@@ -1026,7 +1039,7 @@ void loop() {
                     
                     // 単体購入の連続実行時のための微調整（念のための待機）
                     if (repeatCount > 1) {
-                        delay(1500); 
+                        delay(500); 
                     }
                 }
             }
